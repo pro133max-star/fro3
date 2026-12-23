@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f36b21">
+  <meta name="description" content="الصفحة الرسمية لتحميل تطبيق فرصة للأندرويد.">
+  <title>فرصة | حمّل التطبيق</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="header">
+      <a class="brand" href="index.html" aria-label="فرصة - الرئيسية">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <span>فُرصة</span>
+      </a>
+      <span class="official"><span class="status-dot"></span> الصفحة الرسمية للتطبيق</span>
+    </header>
+
+    <section class="hero" aria-labelledby="main-title">
+      <div class="visual" aria-hidden="true">
+        <span class="orbit orbit-a"></span><span class="orbit orbit-b"></span>
+        <div class="app-icon-frame"><img src="assets/logo.svg" alt="" class="app-icon"></div>
+        <span class="spark spark-a">✦</span><span class="spark spark-b">✧</span>
+      </div>
+      <div class="intro">
+        <span class="kicker">تطبيق فرصة للأندرويد</span>
+        <h1 id="main-title">فرصتك <span>تبدأ هنا</span></h1>
+        <p>كل ما عليك هو تحميل تطبيق فرصة وتثبيته على جهازك. ابدأ الآن بخطوة بسيطة.</p>
+      </div>
+
+      <section class="download-card" aria-label="تحميل التطبيق">
+        <div class="card-heading">
+          <div class="android-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 8.2 5.5 5.8M17 8.2l1.5-2.4M5.2 10.1c0-3.2 3-5.6 6.8-5.6s6.8 2.4 6.8 5.6v7.1c0 .8-.6 1.4-1.4 1.4H6.6c-.8 0-1.4-.6-1.4-1.4zM8.4 12v.1m7.2-.1v.1M8 18.6v2m8-2v2"/></svg>
+          </div>
+          <div><strong>تطبيق فرصة</strong><small>نسخة أندرويد · ملف APK</small></div>
+          <span class="secure-tag"><i></i> تنزيل مباشر</span>
+        </div>
+        <button id="installBtn" class="download-btn" type="button">
+          <span>تثبيت فرصة</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>
+        </button>
+        <ol class="install-steps">
+          <li>نزّل ملف APK بالضغط على الزر.</li>
+          <li>افتح forsa.apk من إشعار التنزيل أو مجلد التنزيلات.</li>
+          <li>اتبع مُثبّت Android وأكّد التثبيت. إذا طُلب إذن، اسمح لهذا المتصفح بتثبيت التطبيقات من الإعدادات ثم عُد للمتابعة.</li>
+        </ol>
+        <p id="status" class="status" role="status">بعد التنزيل، افتح forsa.apk من إشعار التنزيلات أو مجلد التنزيلات.</p>
+        <div class="card-foot"><span>سهل وسريع</span><span class="foot-separator"></span><span>متوافق مع Android</span></div>
+      </section>
+
+      <div class="help-note"><span class="info-icon">i</span><span>لا يبدأ التثبيت إلا بعد فتح الملف وتأكيده في Android.</span></div>
+    </section>
+
+    <footer class="footer"><span>© <span id="year"></span> فرصة</span><span>صُممت لتسهيل الوصول إلى التطبيق</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
